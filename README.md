@@ -108,7 +108,7 @@ gantt
     BSc (Hons) Computer Science :2022-09, 2025-07
     Foundation Year :2022-01, 2022-08
     section Professional
-    General Operative, Artifex :2026-05, 2026-11
+    General Operative, Artifex :2026-03, 2026-11
     Customer Service, Unique Venue / Wilson Vale :2025-09, 2026-11
     Helpdesk Support Analyst, De-experience :2024-07, 2024-09
 ```
@@ -120,7 +120,7 @@ gantt
 <td width="50%">
 
 **🏭 General Operative**  
-*Artifex Interior Systems Limited, Birmingham area, UK* | May 2026 – Present
+*Artifex Interior Systems Limited, Birmingham area, UK* | Mar 2026 – Present
 
 - Support automotive manufacturing and assembly operations, ensuring compliance with production and quality standards.
 - Conduct quality inspections and identify defects to maintain product consistency.
