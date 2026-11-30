@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=00D9FF&center=true&vCenter=true&width=940&lines=Hi+%F0%9F%91%8B%2C+I'm+Henry+Amadi;Data+Analyst+%7C+IT+Support+Specialist;Computer+Science+Graduate;Transforming+Data+into+Actionable+Insights" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=00D9FF&center=true&vCenter=true&width=940&lines=Hi+%F0%9F%91%8B%2C+I'm+Henry+Amadi;Full-Stack+Web+Developer;Computer+Science+Graduate;Building+Web+and+Ecommerce+Experiences" alt="Typing SVG" />
 </div>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/henry-amadi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/henry-amadi)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:amadichituga@hotmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=google-chrome)](https://henry-amadi.dev)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=google-chrome)](https://henry-amadi.github.io/Profiolio/)
 [![GitHub followers](https://img.shields.io/github/followers/Henry-Amadi?style=for-the-badge&logo=github)](https://github.com/Henry-Amadi)
 
 </div>
@@ -15,24 +15,25 @@
 
 ## 👨‍💻 Professional Summary
 
-Motivated and detail-oriented **Computer Science Graduate** with strong expertise in **IT support, data analysis, and technology solutions**. Experienced in troubleshooting, data collection, and software application assistance, leveraging tools such as **SQL, Python, and Microsoft 365**. Proven track record in providing exceptional customer support, resolving technical incidents, and communicating data insights to both technical and non-technical audiences.
+**Computer Science Graduate** and **full-stack web developer** with experience building end-to-end applications covering user authentication, database operations, cloud storage, payments, responsive customer-facing interfaces and real-time functionality. Strong practical understanding of website development, debugging, customer journeys and frontend/backend integration, supported by experience using Git/GitHub and Agile development practices.
+
+Also brings technical support and customer service experience, including resolving **50+ support cases per week** with a **95% first-contact resolution rate**. Interested in applying existing web development and ecommerce experience within a **Shopify-focused role** while developing deeper expertise in Liquid, Shopify Online Store 2.0, ecommerce optimisation, SEO and digital marketing.
 
 ### 🚀 Quick Facts
 
 ```javascript
 const henryAmadi = {
     location: "Birmingham, UK 🇬🇧",
-    roles: ["Data Analyst", "IT Support Specialist", "Computer Science Graduate"],
-    education: "BSc Computer Scie - 2:1",
+    roles: ["Web Developer", "Full-Stack Developer", "Computer Science Graduate"],
+    education: "BSc (Hons) Computer Science - 2:1",
     university: "Birmingham City University",
-    specializations: ["Data Analysis", "IT Support", "Technical Documentation"],
-    certifications: ["Google Data Analytics", "Cisco Networking"],
-    ticketsResolved: "50+ weekly",
-    customerSatisfaction: "98%",
+    specializations: ["Web Development", "Ecommerce", "Full-Stack Development"],
+    weeklySupportCases: "50+",
     firstContactResolution: "95%",
-    passions: ["Data Insights", "Problem Solving", "Process Improvement", "Customer Excelle"],
-    currentFocus: "Data Analytics & IT Support Solutions",
-    availableFor: ["Data Analysis Roles", "IT Support Positions", "Technical Consulting"]
+    onboardingTimeReduction: "30%",
+    passions: ["Ecommerce", "Shopify", "Digital Customer Experiences", "Problem Solving"],
+    currentFocus: "Web development and ecommerce, with a focus on Shopify roles",
+    availableFor: ["Shopify Roles", "Web Development Roles", "Ecommerce Development"]
 };
 ```
 
@@ -45,70 +46,69 @@ const henryAmadi = {
 ## 💻 Technical Arsenal
 
 <details open>
-<summary><b>📊 Data Analysis & Visualization</b></summary>
+<summary><b>🌐 Web & Ecommerce Development</b></summary>
 <br>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)
 
 </details>
 
 <details open>
-<summary><b>🛠️ IT Support & Systems</b></summary>
+<summary><b>⚙️ Backend, Databases & Cloud</b></summary>
+<br>
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+</details>
+
+<details open>
+<summary><b>💻 Programming & Tools</b></summary>
+<br>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</details>
+
+<details open>
+<summary><b>🛠️ Technical Support & Systems</b></summary>
 <br>
 
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
-![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Conflue](https://img.shields.io/badge/Conflue-172B4D?style=for-the-badge&logo=conflue&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</details>
-
-<details open>
-<summary><b>💻 Programming & Development</b></summary>
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🌐 Networking & Infrastructure</b></summary>
-<br>
-
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Network Security](https://img.shields.io/badge/Network_Security-FF6600?style=for-the-badge&logo=security&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-005571?style=for-the-badge&logo=protocols&logoColor=white)
-![VPN](https://img.shields.io/badge/VPN-00A4EF?style=for-the-badge&logo=vpn&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 
 </details>
 
 ---
 
-## 💼 Professional Experie
+## 💼 Professional Experience
 
 ```mermaid
 gantt
     title Career Journey
     dateFormat YYYY-MM
     section Education
-    BSc Computer Scie :2022-09, 2025-06
-    Foundation Programme :2022-01, 2022-08
+    BSc (Hons) Computer Science :2022-09, 2025-07
+    Foundation Year :2022-01, 2022-08
     section Professional
-    Data Analyst, Ayokunle Creative :2024-09, 2025-12
-    Customer Service, UVB/Wilson :2022-01, 2024-08
-    IT Support Analyst, De Experience :2019-01, 2021-12
+    General Operative, Artifex :2026-05, 2026-11
+    Customer Service, Unique Venue / Wilson Vale :2025-09, 2026-11
+    Helpdesk Support Analyst, De-experience :2024-07, 2024-09
 ```
 
 ### 🎯 Current & Recent Roles
@@ -117,38 +117,24 @@ gantt
 <tr>
 <td width="50%">
 
-**📊 Data Analyst & Administrative Support**  
-*Ayokunle Creative Studio* | Jan 2019 – Dec 2021
+**🏭 General Operative**  
+*Artifex Interior Systems Limited, Birmingham area, UK* | May 2026 – Present
 
-**Key Responsibilities:**
-- 📋 HR documentation and data management
-- 🤝 Meeting coordination and minute-taking
-- 📁 Compliance and employee lifecycle documentation
-- 📝 Project documentation support
-
-**Key Achievements:**
-- ✅ Maintained comprehensive HR documentation systems
-- ✅ Enhanced internal communication workflows
-- ✅ Supported training and apprenticeship programs
-- ✅ Ensured compliance with data confidentiality standards
+- Support automotive manufacturing and assembly operations, ensuring compliance with production and quality standards.
+- Conduct quality inspections and identify defects to maintain product consistency.
+- Collaborate with cross-functional teams to achieve production targets and improve operational efficiency.
+- Follow established manufacturing procedures and workplace health and safety regulations.
+- Identify and report operational issues to minimise production disruptions.
 
 </td>
 <td width="50%">
 
-**🎫 Customer Service & Front-of-House Assistant**  
-*Uvb/Wilson, Birmingham* | Jan 2022 – Present
+**🎫 Customer Service / Hospitality Assistant**  
+*Unique Venue / Wilson Vale* | Sep 2025 – Present
 
-**Key Responsibilities:**
-- 😊 Exceptional customer service delivery
-- 📞 Query and complaint resolution
-- 🎯 Order handling and accuracy
-- 📊 Feedback documentation
-
-**Key Achievements:**
-- ✅ **98% customer satisfaction** score
-- ✅ Handled high-volume customer interactions
-- ✅ Maintained professionalism under pressure
-- ✅ Accurate allergen tracking and documentation
+- Managed customer queries and complaints and provided practical resolutions.
+- Balanced multiple customer requirements in a fast-paced environment.
+- Developed strong communication, organisation and customer-service skills.
 
 </td>
 </tr>
@@ -156,28 +142,28 @@ gantt
 
 ### 🏆 Previous Experience
 
-**💻 IT & Helpdesk Support Analyst** | *De Experience Global Limited (Remote, Nigeria)* | Sep 2024 – Present
+**💻 Helpdesk Support Analyst** | *De-experience Global Limited (Remote)* | Jul 2024 – Sep 2024
 
 <table>
 <tr>
 <td width="50%">
 
 **Responsibilities:**
-- 🎫 Support ticket analysis and resolution
-- 👥 Active Directory and M365 management
-- 📝 Technical documentation
-- 🔧 System troubleshooting
-- 💬 User training and communication
+- Managed and resolved more than 50 technical support cases per week while maintaining a 95% first-contact resolution rate.
+- Applied structured troubleshooting and debugging techniques to diagnose and resolve user issues.
+- Analysed recurring support-ticket data using Excel to identify patterns and contribute to improvements in system reliability.
+- Administered Active Directory and Microsoft 365 accounts.
+- Communicated technical issues and solutions clearly to users with different levels of technical knowledge.
+- Maintained accurate documentation of incidents, actions and resolutions.
 
 </td>
 <td width="50%">
 
 **Key Achievements:**
-- ✅ Resolved **50+ weekly tickets** with **95% first-contact resolution**
-- ✅ Reduced onboarding time by **30%** through process improvements
-- ✅ Built comprehensive knowledge base
-- ✅ Enhanced system reliability through data-driven insights
-- ✅ Maintained operational continuity for 200+ users
+- Resolved **50+ weekly support cases** with **95% first-contact resolution**
+- Contributed to changes that reduced onboarding time by **30%**
+- Supported employee onboarding processes
+- Used ticket data to help improve system reliability
 
 </td>
 </tr>
@@ -191,46 +177,46 @@ gantt
 <tr>
 <td width="25%" align="center">
 
-### 📊 Data Analysis
-- SQL Query Writing
-- Python Data Processing
-- Excel Advanced Functions
-- Power BI Dashboards
-- Data Visualization
-- Statistical Analysis
+### 🌐 Web Development
+- HTML, CSS, JavaScript
+- PHP and Bootstrap
+- Responsive interfaces
+- Frontend/backend integration
+- Git and GitHub
+- Agile delivery
 
 </td>
 <td width="25%" align="center">
 
-### 💻 IT Support
-- Helpdesk Management
+### 🛒 Ecommerce
+- Customer-facing ecommerce
+- Product and transaction flows
+- Stripe and PayPal
+- Session management
+- Usability and conversion
+- Shopify interest (Liquid, Online Store 2.0, SEO)
+
+</td>
+<td width="25%" align="center">
+
+### ⚙️ Full-Stack
+- Node.js and Express.js
+- Firebase Authentication
+- Cloud Firestore
+- MySQL
+- Real-time application logic
+- Cloud storage
+
+</td>
+<td width="25%" align="center">
+
+### 🛠️ Technical Support
+- Helpdesk support
 - Active Directory
-- Microsoft 365 Admin
-- Remote Support
-- System Troubleshooting
-- User Account Management
-
-</td>
-<td width="25%" align="center">
-
-### 🛠️ Technical Skills
-- JIRA & Confluence
-- Network Configuration
-- Technical Documentation
-- Process Improvement
-- Knowledge Base Creation
-- Incident Management
-
-</td>
-<td width="25%" align="center">
-
-### 🤝 Soft Skills
-- Customer Service
-- Problem Solving
-- Team Collaboration
-- Clear Communication
-- Attention to Detail
-- Adaptability
+- Microsoft 365
+- Issue resolution
+- User support
+- Process improvement
 
 </td>
 </tr>
@@ -244,12 +230,9 @@ gantt
 
 | Metric | Achievement | Context |
 |--------|-------------|---------|
-| 🎫 **Weekly Tickets Resolved** | 50+ | Consistent high-volume support delivery |
-| ✅ **First-Contact Resolution** | 95% | Efficient problem-solving and user satisfaction |
-| 😊 **Customer Satisfaction** | 98% | Excellence in customer service delivery |
-| ⏱️ **Onboarding Time Reduction** | 30% | Process optimization through data-driven improvements |
-| 👥 **Users Supported** | 200+ | Large-scale IT support management |
-| 📚 **Knowledge Base Articles** | 50+ | Comprehensive technical documentation |
+| 🎫 **Weekly Support Cases** | 50+ | Technical support at De-experience Global Limited |
+| ✅ **First-Contact Resolution** | 95% | Efficient troubleshooting and issue resolution |
+| ⏱️ **Onboarding Time Reduction** | 30% | Improvements to employee onboarding processes |
 
 </div>
 
@@ -286,69 +269,51 @@ gantt
 
 ---
 
-## 🎓 Education & Certifications
+## 🎓 Education
 
-**🎓 BSc Computer Science** - **Grade: 2:1**  
-*Birmingham City University, Birmingham, UK* | Sept 2022 - June 2025
-- Strong foundation in computer science principles and applications
-- Focus on data structures, algorithms, and software development
-- Practical experience in programming and system design
+**🎓 BSc (Hons) Computer Science** - **Grade: 2:1**  
+*Birmingham City University, Birmingham, UK* | Sep 2022 – Jul 2025
+- Relevant coursework: Full Stack Application Development, Web Design & Development, Cloud Computing, Computer Systems, Security & Networks, Cyber Security, Artificial Intelligence & Machine Learning, Object-Oriented Programming, Data Structures & Algorithms
 
-**🎓 Foundation in Film and Technology/Computing Networks and Games Technology**  
-*Birmingham City University International College* | Jan 2022 - Aug 2022
-- Preparatory studies for degree-level computer science
-- Introduction to computing networks and technology fundamentals
-
-### 📜 Professional Certifications
-
-<div align="center">
-
-| Certification | Provider | Year | Skills Acquired |
-|--------------|----------|------|-----------------|
-| 🏆 **Google Data Analytics Professional Certificate** | Google | 2024 | Data Analysis, SQL, Spreadsheets, Tableau, R Programming |
-| 🌐 **Cisco Networking** | Cisco | 2023 | Network Configuration, Troubleshooting, Security, Routing & Switching |
-
-</div>
+**🎓 Foundation Year**  
+*Birmingham City International College* | Jan 2022 – Aug 2022
+- ICT Skills – A, Programming Techniques – A, Mathematics – A*, Physics – A, Business Studies – B
 
 ---
 
-## 💡 Featured Projects & Contributions
+## 💡 Featured Projects
 
 <table>
 <tr>
 <td width="50%" align="center">
 
-### 📊 Data Analysis Portfolio
-**Customer Support Analysis Dashboard**
+### 🛒 E-commerce Supermarket Website
 
-<img src="https://img.shields.io/badge/Status-In_Progress-yellow?style=flat-square"/>
+Built a full-stack ecommerce website using HTML, CSS, JavaScript, Bootstrap, PHP and MySQL, with user authentication, session management and complete transaction flows.
 
-Analyzing support ticket trends and patterns using Python and Power BI to identify areas for service improvement.
+**Stack:** `HTML` `CSS` `JavaScript` `Bootstrap` `PHP` `MySQL` `Stripe` `PayPal`
 
-**Stack:** `Python` `SQL` `Power BI` `Excel`
-
-**Key Features:**
-- Ticket volume analysis
-- Resolution time tracking
-- Customer satisfaction metrics
-- Trend identification
+**Highlights:**
+- Stripe and PayPal payment integration
+- Relational database-backed transactions
+- Ecommerce usability and conversion-focused customer journeys
 
 </td>
 <td width="50%" align="center">
 
-### 💻 IT Support Documentation
-**Technical Knowledge Base**
+### 💼 Job Getter Application
+**Computer Science Project | Birmingham City University**
 
-<img src="https://img.shields.io/badge/Status-Active-success?style=flat-square"/>
+[![GitHub](https://img.shields.io/badge/GitHub-Job_Getter-181717?style=flat-square&logo=github)](https://github.com/Henry-Amadi/Job_Getter)
 
-Comprehensive technical documentation and troubleshooting guides for common IT support scenarios.
+Cross-platform employment marketplace supporting job discovery, applications and messaging, with secure authentication, real-time database operations and cloud storage.
 
-**Stack:** `Confluence` `JIRA` `Markdown`
+**Stack:** `Node.js` `Express.js` `Firebase` `Git` `GitHub`
 
-**Impact:**
-- 50+ documented solutions
-- 40% reduction in repeat tickets
-- Improved team efficiency
+**Highlights:**
+- Frontend and backend customer journeys
+- Agile development in Visual Studio Code
+- Troubleshooting across interconnected components
 
 </td>
 </tr>
@@ -356,36 +321,30 @@ Comprehensive technical documentation and troubleshooting guides for common IT s
 <tr>
 <td width="50%" align="center">
 
-### 🔧 Process Improvement Project
-**Onboarding Automation**
+### 🌱 Android Plant Healthcare Application
 
-<img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square"/>
+[![GitHub](https://img.shields.io/badge/GitHub-Planteria-181717?style=flat-square&logo=github)](https://github.com/Henry-Amadi/Planteria)
 
-Streamlined employee onboarding process through automation and standardization.
+Android application built with Java and XML, using Firebase Authentication, Cloud Firestore and Firebase Storage.
 
-**Stack:** `PowerShell` `Active Directory` `M365`
+**Stack:** `Java` `XML` `Firebase` `TensorFlow Lite`
 
-**Results:**
-- 30% time reduction
-- Improved accuracy
-- Enhanced user experience
+**Highlights:**
+- Push notifications, watering reminders and growth tracking
+- TensorFlow Lite integration
+- Structured testing and troubleshooting
 
 </td>
 <td width="50%" align="center">
 
-### 📈 Data Visualization
-**HR Analytics Dashboard**
+### 🌐 Portfolio Website
 
-<img src="https://img.shields.io/badge/Status-Active-success?style=flat-square"/>
+[![Live](https://img.shields.io/badge/Live-Portfolio-00C7B7?style=flat-square)](https://henry-amadi.github.io/Profiolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profiolio-181717?style=flat-square&logo=github)](https://github.com/Henry-Amadi/Profiolio)
 
-Interactive dashboard for HR metrics and employee lifecycle tracking.
+Personal portfolio site built with HTML, CSS and JavaScript, showcasing projects, experience and contact details.
 
-**Stack:** `Python` `Pandas` `Matplotlib` `Excel`
-
-**Features:**
-- Employee data tracking
-- Compliance monitoring
-- Visual reporting
+**Stack:** `HTML` `CSS` `JavaScript`
 
 </td>
 </tr>
@@ -393,14 +352,12 @@ Interactive dashboard for HR metrics and employee lifecycle tracking.
 
 ---
 
-## 🌱 Currently Working On
+## 🌱 Current Focus
 
-- 📊 **Advanced Data Analytics Projects** - Building comprehensive analytics dashboards using Python and Power BI
-- 🎓 **Professional Development** - Pursuing additional certifications in cloud computing and data science
-- 💻 **Open Source Contributions** - Contributing to data analysis and IT automation projects
-- 📚 **Technical Blog** - Documenting learnings in data analysis and IT support best practices
-- 🔧 **Automation Scripts** - Developing Python scripts for IT support process automation
-- 🌐 **Personal Portfolio Website** - Showcasing projects and professional achievements
+- Applying existing web development and ecommerce experience in **Shopify-focused roles**
+- Developing deeper practical expertise in **Liquid**, **Shopify Online Store 2.0**, ecommerce optimisation, **SEO** and digital marketing
+- Interest in ecommerce development, AI-assisted workflows and digital customer experiences
+- Maintaining the [portfolio website](https://henry-amadi.github.io/Profiolio/)
 
 ---
 
@@ -410,22 +367,22 @@ Interactive dashboard for HR metrics and employee lifecycle tracking.
 <tr>
 <td width="50%">
 
-### 🎯 Technical Excellence
-- **Data Analysis** expertise with Python and SQL
-- **IT Support** with 95% first-contact resolution
-- **Microsoft 365** and Active Directory proficiency
-- **Process Improvement** through data-driven insights
-- **Customer-centric** approach to problem-solving
+### 🎯 Technical Experience
+- **Full-stack web development** with HTML, CSS, JavaScript, PHP, Node.js and Firebase
+- **Ecommerce** experience including Stripe and PayPal payments
+- **Technical support** with 95% first-contact resolution
+- **Microsoft 365** and Active Directory administration
+- **Customer-centred** approach to problem-solving
 
 </td>
 <td width="50%">
 
 ### 🤝 Professional Attributes
-- **Strong analytical** and problem-solving skills
-- **Excellent communication** with technical and non-technical audiences
-- **Team collaboration** and cross-functional coordination
-- **Attention to detail** in documentation and processes
-- **Continuous learning** mindset and adaptability
+- Strong problem-solving and debugging skills
+- Clear communication with technical and non-technical audiences
+- Team collaboration and cross-functional coordination
+- Attention to detail in documentation and processes
+- Continuous learning mindset, including Shopify and ecommerce SEO
 
 </td>
 </tr>
@@ -437,16 +394,12 @@ Interactive dashboard for HR metrics and employee lifecycle tracking.
 
 <div align="center">
 
-| Achievement | Year | Impact |
-|------------|------|--------|
-| 🎓 **BSc Computer Science (2:1)** | 2025 | Strong academic foundation in computer science |
-| 🏅 **98% Customer Satisfaction** | 2022-2024 | Exceptional service delivery at NEC Birmingham |
-| 💻 **50+ Weekly Tickets Resolved** | 2019-2021 | Consistent high-volume support performance |
-| ⚡ **95% First-Contact Resolution** | 2019-2021 | Efficient problem-solving and user satisfaction |
-| 📈 **30% Onboarding Improvement** | 2020 | Process optimization through automation |
-| 📚 **50+ Knowledge Base Articles** | 2019-2021 | Comprehensive technical documentation |
-| 🎖️ **Google Data Analytics Certified** | 2024 | Professional certification in data analysis |
-| 🌐 **Cisco Networking Certified** | 2023 | Network configuration and security expertise |
+| Achievement | Period | Impact |
+|------------|--------|--------|
+| 🎓 **BSc (Hons) Computer Science (2:1)** | Jul 2025 | Degree from Birmingham City University |
+| 💻 **50+ Weekly Support Cases** | Jul 2024 – Sep 2024 | High-volume technical support delivery |
+| ⚡ **95% First-Contact Resolution** | Jul 2024 – Sep 2024 | Efficient troubleshooting and issue resolution |
+| 📈 **30% Onboarding Time Reduction** | Jul 2024 – Sep 2024 | Improvements to employee onboarding processes |
 
 </div>
 
@@ -454,13 +407,11 @@ Interactive dashboard for HR metrics and employee lifecycle tracking.
 
 ## 🤝 Open to Collaborate On
 
-- 📊 **Data Analysis Projects** - Business intelligence, data visualization, and insights generation
-- 💻 **IT Support Solutions** - Helpdesk automation, process improvement, and technical documentation
-- 🔧 **Process Automation** - Python scripts for IT operations and data processing
-- 📈 **Analytics Dashboards** - Power BI and Python-based reporting solutions
-- 🌐 **Open Source Projects** - Data analysis tools and IT support utilities
-- 📚 **Technical Writing** - Documentation, tutorials, and best practice guides
-- 🎓 **Knowledge Sharing** - Mentoring aspiring IT professionals and data analysts
+- 🛒 **Ecommerce websites** - customer-facing product and transaction flows, payments and usability
+- 🌐 **Full-stack web applications** - authentication, databases, cloud storage and real-time features
+- 🛍️ **Shopify learning projects** - Liquid, Online Store 2.0, ecommerce SEO and digital marketing
+- 💻 **Technical support process improvement** - troubleshooting, documentation and onboarding
+- 📱 **Mobile and web apps** - Android, Firebase and cross-platform customer journeys
 
 ---
 
@@ -469,9 +420,10 @@ Interactive dashboard for HR metrics and employee lifecycle tracking.
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-amadichituga%40hotmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amadichituga@hotmail.com)
-[![Phone](https://img.shields.io/badge/Phone-%2B44(0)7471796394-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+447471796394)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/henry-amadi)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://henry-amadi.dev)
+[![Phone](https://img.shields.io/badge/Phone-%2B44%207471%20796394-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+447471796394)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henry-amadi)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://henry-amadi.github.io/Profiolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-Henry--Amadi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Henry-Amadi)
 
 **📍 Location:** Birmingham, UK 🇬🇧  
 **🌍 Timezone:** GMT (UTC+0)  
@@ -485,9 +437,9 @@ Interactive dashboard for HR metrics and employee lifecycle tracking.
 
 <div align="center">
 
-**Data Analytics** • **IT Support** • **Business Intelligence** • **Process Automation**  
-**Technical Documentation** • **Customer Service Excellence** • **System Administration**  
-**Network Security** • **Cloud Computing** • **Problem Solving**
+**Ecommerce Development** • **Shopify** • **Full-Stack Web Development** • **SEO**  
+**Digital Marketing** • **Digital Customer Experiences** • **AI-Assisted Workflows**  
+**Technical Support** • **Cloud Platforms** • **Problem Solving**
 
 </div>
 
@@ -495,7 +447,7 @@ Interactive dashboard for HR metrics and employee lifecycle tracking.
 
 <div align="center">
 
-### 💡 "Transforming data into actionable insights and solving technical challenges with precision"
+### 💡 "Building web and ecommerce experiences with a clear view of the customer journey"
 
 ### 🎯 Let's Connect and Create Value Together!
 
@@ -508,6 +460,6 @@ Interactive dashboard for HR metrics and employee lifecycle tracking.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 
-*Last Updated: October 2025*
+*Last Updated: November 2026*
 
 </div>
