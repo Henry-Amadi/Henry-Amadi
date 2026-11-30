@@ -19,6 +19,8 @@
 
 Also brings technical support and customer service experience, including resolving **50+ support cases per week** with a **95% first-contact resolution rate**. Interested in applying existing web development and ecommerce experience within a **Shopify-focused role** while developing deeper expertise in Liquid, Shopify Online Store 2.0, ecommerce optimisation, SEO and digital marketing.
 
+**Currently exploring:** Network Fundamentals, Operating Systems and Data Science.
+
 ### 🚀 Quick Facts
 
 ```javascript
